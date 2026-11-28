@@ -8,7 +8,7 @@ export function verificarToken(req, res, next) {
     return res.status(401).json({ error: "Falta el token" });
   }
   try {
-    req.usuario = jwt.verify(token, process.env.JWT_SECRET);
+    req.usuario = jwt.verify(token, process.env.JWT_SECRET); // { id, rol, email, nombre }
     next();
   } catch {
     return res.status(401).json({ error: "Token inválido o vencido" });

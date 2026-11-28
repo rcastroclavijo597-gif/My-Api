@@ -1,7 +1,7 @@
 {
-  "name": "actividad-6",
+  "name": "vibra-api",
   "version": "1.0.0",
-  "description": "API de la tienda organizada en carpetas",
+  "description": "API de Vibra (organización de eventos) con Express + MySQL",
   "main": "src/server.js",
   "scripts": {
     "start": "node --env-file=.env src/server.js",
